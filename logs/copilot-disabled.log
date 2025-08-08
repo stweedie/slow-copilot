@@ -1,0 +1,1115 @@
+Info 0    [15:18:36.729] Starting TS Server
+Info 1    [15:18:36.729] Version: 5.9.2
+Info 2    [15:18:36.729] Arguments: /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/node /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot --enableTelemetry --cancellationPipeName /tmp/vscode-typescript1000/cad01de05735c3f2d6fb/tscancellation-2e26057675c794b0b347.tmp* --logVerbosity verbose --logFile /home/skyler/.vscode-server/data/logs/20250808T150924/exthost7/vscode.typescript-language-features/tsserver-log-9wJXxm/tsserver.log --traceDirectory "/home/skyler/.vscode-server/data/logs/20250808T150924/exthost7/vscode.typescript-language-features/tsserver-log-9wvIIO" --globalPlugins vue-typescript-plugin-pack --pluginProbeLocations /home/skyler/.vscode-server/extensions/vue.volar-3.0.5 --locale en --noGetErrOnBackgroundUpdate --canUseWatchEvents --validateDefaultNpmLocation --useNodeIpc
+Info 3    [15:18:36.729] Platform: linux NodeVersion: v22.17.0 CaseSensitive: true
+Info 4    [15:18:36.729] ServerMode: undefined hasUnknownServerMode: undefined
+Info 5    [15:18:36.732] currentDirectory:: /mnt/c/Users/skyler/scoop/apps/vscode/1.103.0 useCaseSensitiveFileNames:: true
+Info 6    [15:18:36.732] libs Location:: /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib
+Info 7    [15:18:36.732] globalTypingsCacheLocation:: /home/skyler/.cache/typescript/5.9
+Info 8    [15:18:36.733] Binding...
+Info 9    [15:18:36.737] request:
+    {
+      "seq": 0,
+      "type": "request",
+      "command": "configure",
+      "arguments": {
+        "hostInfo": "vscode",
+        "preferences": {
+          "providePrefixAndSuffixTextForRename": true,
+          "allowRenameOfImportPath": true,
+          "includePackageJsonAutoImports": "auto",
+          "excludeLibrarySymbolsInNavTo": true
+        }
+      }
+    }
+Info 10   [15:18:36.738] Host information vscode
+Info 11   [15:18:36.738] response:
+    {"seq":0,"type":"response","command":"configure","request_seq":0,"success":true}
+Perf 12   [15:18:36.738] 0::configure: async elapsed time (in milliseconds) 0.8548
+Info 13   [15:18:36.738] request:
+    {
+      "seq": 1,
+      "type": "request",
+      "command": "compilerOptionsForInferredProjects",
+      "arguments": {
+        "options": {
+          "module": "ESNext",
+          "moduleResolution": "Bundler",
+          "target": "ES2022",
+          "jsx": "react-jsx",
+          "allowImportingTsExtensions": true,
+          "strictNullChecks": true,
+          "strictFunctionTypes": true,
+          "sourceMap": true,
+          "allowJs": true,
+          "allowSyntheticDefaultImports": true,
+          "allowNonTsExtensions": true,
+          "resolveJsonModule": true
+        }
+      }
+    }
+Perf 14   [15:18:36.739] 1::compilerOptionsForInferredProjects: elapsed time (in milliseconds) 0.3240
+Info 15   [15:18:36.739] response:
+    {"seq":0,"type":"response","command":"compilerOptionsForInferredProjects","request_seq":1,"success":true,"body":true}
+Info 16   [15:18:36.739] request:
+    {
+      "seq": 2,
+      "type": "request",
+      "command": "updateOpen",
+      "arguments": {
+        "changedFiles": [],
+        "closedFiles": [],
+        "openFiles": [
+          {
+            "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+            "fileContent": "<script setup lang=\"ts\">\nimport { ref } from 'vue'\n\ndefineProps<{ msg: string }>()\n\nconst count = ref(0)\n</script>\n\n<template>\n  <h1>{{ msg }}</h1>\n\n  <div class=\"card\">\n    <button type=\"button\" @click=\"count++\">count is {{ count }}</button>\n    <p>\n      Edit\n      <code>components/HelloWorld.vue</code> to test HMR\n    </p>\n  </div>\n\n  <p>\n    Check out\n    <a href=\"https://vuejs.org/guide/quick-start.html#local\" target=\"_blank\"\n      >create-vue</a\n    >, the official Vue + Vite starter\n  </p>\n  <p>\n    Learn more about IDE Support for Vue in the\n    <a\n      href=\"https://vuejs.org/guide/scaling-up/tooling.html#ide-support\"\n      target=\"_blank\"\n      >Vue Docs Scaling up Guide</a\n    >.\n  </p>\n  <p class=\"read-the-docs\">Click on the Vite and Vue logos to learn more</p>\n</template>\n\n<style scoped>\n.read-the-docs {\n  color: #888;\n}\n</style>\n",
+            "projectRootPath": "/home/skyler/source/side-projects/slow-copilot",
+            "plugins": [
+              "vue-typescript-plugin-pack"
+            ]
+          }
+        ]
+      }
+    }
+Info 17   [15:18:36.740] getConfigFileNameForFile:: File: /home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue ProjectRootPath: /home/skyler/source/side-projects/slow-copilot:: Result: /home/skyler/source/side-projects/slow-copilot/tsconfig.json
+Info 18   [15:18:36.741] Creating ConfiguredProject: /home/skyler/source/side-projects/slow-copilot/tsconfig.json, currentDirectory: /home/skyler/source/side-projects/slow-copilot
+Info 19   [15:18:36.742] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/tsconfig.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.json WatchType: Config file
+Info 20   [15:18:36.742] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":1,"path":"/home/skyler/source/side-projects/slow-copilot/tsconfig.json"}}
+Info 21   [15:18:36.748] Config: /home/skyler/source/side-projects/slow-copilot/tsconfig.json : {
+ "rootNames": [],
+ "options": {
+  "configFilePath": "/home/skyler/source/side-projects/slow-copilot/tsconfig.json"
+ },
+ "projectReferences": [
+  {
+   "path": "/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json",
+   "originalPath": "./tsconfig.app.json"
+  },
+  {
+   "path": "/home/skyler/source/side-projects/slow-copilot/tsconfig.node.json",
+   "originalPath": "./tsconfig.node.json"
+  }
+ ]
+}
+Info 22   [15:18:36.760] Config: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json : {
+ "rootNames": [
+  "/home/skyler/source/side-projects/slow-copilot/src/main.ts",
+  "/home/skyler/source/side-projects/slow-copilot/src/vite-env.d.ts"
+ ],
+ "options": {
+  "noEmit": true,
+  "module": 99,
+  "moduleResolution": 100,
+  "resolveJsonModule": true,
+  "allowImportingTsExtensions": true,
+  "moduleDetection": 3,
+  "jsx": 1,
+  "jsxImportSource": "vue",
+  "noImplicitThis": true,
+  "strict": true,
+  "verbatimModuleSyntax": true,
+  "target": 99,
+  "useDefineForClassFields": true,
+  "esModuleInterop": true,
+  "forceConsistentCasingInFileNames": true,
+  "skipLibCheck": true,
+  "lib": [
+   "lib.es2020.d.ts",
+   "lib.dom.d.ts",
+   "lib.dom.iterable.d.ts"
+  ],
+  "types": [],
+  "tsBuildInfoFile": "/home/skyler/source/side-projects/slow-copilot/node_modules/.tmp/tsconfig.app.tsbuildinfo",
+  "noUnusedLocals": true,
+  "noUnusedParameters": true,
+  "erasableSyntaxOnly": true,
+  "noFallthroughCasesInSwitch": true,
+  "noUncheckedSideEffectImports": true,
+  "configFilePath": "/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json"
+ }
+}
+Info 23   [15:18:36.760] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.json WatchType: Config file
+Info 24   [15:18:36.760] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":2,"path":"/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json"}}
+Info 25   [15:18:36.760] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/tsconfig/tsconfig.dom.json 2000 undefined Config: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Extended config file
+Info 26   [15:18:36.760] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":3,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/tsconfig/tsconfig.dom.json"}}
+Info 27   [15:18:36.760] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/tsconfig/tsconfig.json 2000 undefined Config: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Extended config file
+Info 28   [15:18:36.761] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":4,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/tsconfig/tsconfig.json"}}
+Info 29   [15:18:36.761] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src 1 undefined Config: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Wild card directory
+Info 30   [15:18:36.761] event:
+    {"seq":0,"type":"event","event":"createDirectoryWatcher","body":{"id":5,"path":"/home/skyler/source/side-projects/slow-copilot/src","recursive":true,"ignoreUpdate":true}}
+Info 31   [15:18:36.761] Elapsed:: 0.06397300000000428ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src 1 undefined Config: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Wild card directory
+Info 32   [15:18:36.761] Creating ConfiguredProject: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json, currentDirectory: /home/skyler/source/side-projects/slow-copilot
+Info 33   [15:18:36.762] event:
+    {"seq":0,"type":"event","event":"projectLoadingStart","body":{"projectName":"/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json","reason":"Creating project referenced in solution /home/skyler/source/side-projects/slow-copilot/tsconfig.json to find possible configured project for /home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue to open"}}
+Info 34   [15:18:36.762] Loading global plugin vue-typescript-plugin-pack
+Info 35   [15:18:36.762] Enabling plugin vue-typescript-plugin-pack from candidate paths: /home/skyler/.vscode-server/extensions/vue.volar-3.0.5,/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/typescript.js/../../..
+Info 36   [15:18:36.763] Loading vue-typescript-plugin-pack from /home/skyler/.vscode-server/extensions/vue.volar-3.0.5 (resolved to /home/skyler/.vscode-server/extensions/vue.volar-3.0.5/node_modules)
+Info 37   [15:18:36.822] Vue: called handler processing 1
+Info 38   [15:18:36.822] Vue specific commands are successfully added.
+Info 39   [15:18:36.823] Plugin validation succeeded
+Info 40   [15:18:36.826] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src/main.ts 500 undefined WatchType: Closed Script info
+Info 41   [15:18:36.826] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":6,"path":"/home/skyler/source/side-projects/slow-copilot/src/main.ts"}}
+Info 42   [15:18:36.826] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src/vite-env.d.ts 500 undefined WatchType: Closed Script info
+Info 43   [15:18:36.826] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":7,"path":"/home/skyler/source/side-projects/slow-copilot/src/vite-env.d.ts"}}
+Info 44   [15:18:36.826] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src/App.vue 500 undefined WatchType: Closed Script info
+Info 45   [15:18:36.826] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":8,"path":"/home/skyler/source/side-projects/slow-copilot/src/App.vue"}}
+Info 46   [15:18:36.827] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src/components/TodoList.vue 500 undefined WatchType: Closed Script info
+Info 47   [15:18:36.827] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":9,"path":"/home/skyler/source/side-projects/slow-copilot/src/components/TodoList.vue"}}
+Info 48   [15:18:36.827] Starting updateGraphWorker: Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json
+Info 49   [15:18:36.859] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined WatchType: node_modules for closed script infos and package.jsons affecting module specifier cache
+Info 50   [15:18:36.859] event:
+    {"seq":0,"type":"event","event":"createDirectoryWatcher","body":{"id":10,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules","recursive":true}}
+Info 51   [15:18:36.859] Elapsed:: 0.10656499999998914ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined WatchType: node_modules for closed script infos and package.jsons affecting module specifier cache
+Info 52   [15:18:37.063] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 53   [15:18:37.063] Elapsed:: 0.010849000000007436ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 54   [15:18:37.063] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 55   [15:18:37.063] event:
+    {"seq":0,"type":"event","event":"createDirectoryWatcher","body":{"id":11,"path":"/home/skyler/source/side-projects/node_modules","recursive":true}}
+Info 56   [15:18:37.063] Elapsed:: 0.10778099999993174ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 57   [15:18:37.063] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 58   [15:18:37.063] event:
+    {"seq":0,"type":"event","event":"createDirectoryWatcher","body":{"id":12,"path":"/home/skyler/source/node_modules","recursive":true}}
+Info 59   [15:18:37.063] Elapsed:: 0.031812000000059015ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 60   [15:18:37.095] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 61   [15:18:37.095] Elapsed:: 0.0069100000000617ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/src 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 62   [15:18:37.095] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vite/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 63   [15:18:37.095] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":13,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vite/package.json"}}
+Info 64   [15:18:37.103] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules 1 undefined WatchType: node_modules for closed script infos and package.jsons affecting module specifier cache
+Info 65   [15:18:37.103] event:
+    {"seq":0,"type":"event","event":"createDirectoryWatcher","body":{"id":14,"path":"/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules","recursive":true}}
+Info 66   [15:18:37.103] Elapsed:: 0.11580799999990177ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules 1 undefined WatchType: node_modules for closed script infos and package.jsons affecting module specifier cache
+Info 67   [15:18:37.402] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vue/jsx-runtime/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 68   [15:18:37.402] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":15,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vue/jsx-runtime/package.json"}}
+Info 69   [15:18:37.402] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 70   [15:18:37.402] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":16,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/package.json"}}
+Info 71   [15:18:37.402] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vue/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 72   [15:18:37.402] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":17,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vue/package.json"}}
+Info 73   [15:18:37.403] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 74   [15:18:37.403] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":18,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/package.json"}}
+Info 75   [15:18:37.403] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/csstype/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 76   [15:18:37.403] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":19,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/csstype/package.json"}}
+Info 77   [15:18:37.403] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 78   [15:18:37.403] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":20,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/package.json"}}
+Info 79   [15:18:37.404] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 80   [15:18:37.404] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":21,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/package.json"}}
+Info 81   [15:18:37.404] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 82   [15:18:37.404] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":22,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/package.json"}}
+Info 83   [15:18:37.404] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 84   [15:18:37.404] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":23,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/package.json"}}
+Info 85   [15:18:37.405] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 86   [15:18:37.405] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":24,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/package.json"}}
+Info 87   [15:18:37.405] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 88   [15:18:37.405] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":25,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/package.json"}}
+Info 89   [15:18:37.405] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 90   [15:18:37.405] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":26,"path":"/home/skyler/source/side-projects/slow-copilot/package.json"}}
+Info 91   [15:18:37.405] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/typescript/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 92   [15:18:37.405] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":27,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/typescript/package.json"}}
+Info 93   [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 94   [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":28,"path":"/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/package.json"}}
+Info 95   [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 96   [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":29,"path":"/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/package.json"}}
+Info 97   [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/dist/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 98   [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":30,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/dist/package.json"}}
+Info 99   [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/dist/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 100  [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":31,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/dist/package.json"}}
+Info 101  [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/dist/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 102  [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":32,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/dist/package.json"}}
+Info 103  [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/dist/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 104  [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":33,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/dist/package.json"}}
+Info 105  [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/lib/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 106  [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":34,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/lib/package.json"}}
+Info 107  [15:18:37.406] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/typings/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 108  [15:18:37.406] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":35,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/typings/package.json"}}
+Info 109  [15:18:37.407] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/dist/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 110  [15:18:37.407] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":36,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/dist/package.json"}}
+Info 111  [15:18:37.407] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/dist/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 112  [15:18:37.407] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":37,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/dist/package.json"}}
+Info 113  [15:18:37.407] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 114  [15:18:37.407] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":38,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/package.json"}}
+Info 115  [15:18:37.407] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 116  [15:18:37.407] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":39,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/package.json"}}
+Info 117  [15:18:37.407] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/package.json 2000 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: File location affecting resolution
+Info 118  [15:18:37.407] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":40,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/package.json"}}
+Info 119  [15:18:37.407] Finishing updateGraphWorker: Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json projectStateVersion: 1 projectProgramVersion: 0 structureChanged: true structureIsReused:: Not Elapsed: 579.698991ms
+Info 120  [15:18:37.407] Project '/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json' (Configured)
+Info 121  [15:18:37.410] 	Files (70)
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es5.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.dom.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.dom.iterable.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.core.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.collection.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.generator.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.iterable.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.promise.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.proxy.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.reflect.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.symbol.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.array.include.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.intl.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.arraybuffer.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.date.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.object.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.string.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.intl.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.typedarrays.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asynciterable.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.intl.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.promise.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.regexp.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.array.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.object.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.string.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.symbol.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.intl.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.bigint.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.date.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.promise.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.sharedmemory.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.string.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.intl.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.number.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.decorators.d.ts
+	/home/skyler/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.decorators.legacy.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/dist/shared.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/dist/reactivity.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/dist/runtime-core.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/csstype/index.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/jsx-runtime/index.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/lib/index.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/typings/babel-parser.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/dist/compiler-core.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/dist/vue.d.mts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts
+	/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue
+	/home/skyler/source/side-projects/slow-copilot/src/components/TodoList.vue
+	/home/skyler/source/side-projects/slow-copilot/src/App.vue
+	/home/skyler/source/side-projects/slow-copilot/src/main.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/hmrPayload.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/customEvent.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/hot.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/importGlob.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vite/types/importMeta.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vite/client.d.ts
+	/home/skyler/source/side-projects/slow-copilot/src/vite-env.d.ts
+
+
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es5.d.ts
+	  Library referenced via 'es5' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts
+	  Library referenced via 'es2015' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.d.ts
+	  Library referenced via 'es2016' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts
+	  Library referenced via 'es2017' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts
+	  Library referenced via 'es2018' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts
+	  Library referenced via 'es2019' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts
+	  Library 'lib.es2020.d.ts' specified in compilerOptions
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.dom.d.ts
+	  Library 'lib.dom.d.ts' specified in compilerOptions
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.dom.iterable.d.ts
+	  Library 'lib.dom.iterable.d.ts' specified in compilerOptions
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.core.d.ts
+	  Library referenced via 'es2015.core' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.collection.d.ts
+	  Library referenced via 'es2015.collection' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.generator.d.ts
+	  Library referenced via 'es2015.generator' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.iterable.d.ts
+	  Library referenced via 'es2015.iterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	  Library referenced via 'es2015.iterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.generator.d.ts'
+	  Library referenced via 'es2015.iterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asynciterable.d.ts'
+	  Library referenced via 'es2015.iterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.object.d.ts'
+	  Library referenced via 'es2015.iterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.string.d.ts'
+	  Library referenced via 'es2015.iterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.promise.d.ts
+	  Library referenced via 'es2015.promise' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.proxy.d.ts
+	  Library referenced via 'es2015.proxy' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.reflect.d.ts
+	  Library referenced via 'es2015.reflect' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.symbol.d.ts
+	  Library referenced via 'es2015.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.iterable.d.ts'
+	  Library referenced via 'es2015.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	  Library referenced via 'es2015.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts'
+	  Library referenced via 'es2015.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts'
+	  Library referenced via 'es2015.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asynciterable.d.ts'
+	  Library referenced via 'es2015.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts
+	  Library referenced via 'es2015.symbol.wellknown' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2015.d.ts'
+	  Library referenced via 'es2015.symbol.wellknown' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.array.include.d.ts
+	  Library referenced via 'es2016.array.include' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.intl.d.ts
+	  Library referenced via 'es2016.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2016.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.arraybuffer.d.ts
+	  Library referenced via 'es2017.arraybuffer' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.date.d.ts
+	  Library referenced via 'es2017.date' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.object.d.ts
+	  Library referenced via 'es2017.object' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.sharedmemory.d.ts
+	  Library referenced via 'es2017.sharedmemory' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.string.d.ts
+	  Library referenced via 'es2017.string' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.intl.d.ts
+	  Library referenced via 'es2017.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.typedarrays.d.ts
+	  Library referenced via 'es2017.typedarrays' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2017.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts
+	  Library referenced via 'es2018.asyncgenerator' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asynciterable.d.ts
+	  Library referenced via 'es2018.asynciterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts'
+	  Library referenced via 'es2018.asynciterable' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.asyncgenerator.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.intl.d.ts
+	  Library referenced via 'es2018.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts'
+	  Library referenced via 'es2018.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.intl.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.promise.d.ts
+	  Library referenced via 'es2018.promise' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.regexp.d.ts
+	  Library referenced via 'es2018.regexp' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2018.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.array.d.ts
+	  Library referenced via 'es2019.array' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.object.d.ts
+	  Library referenced via 'es2019.object' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.string.d.ts
+	  Library referenced via 'es2019.string' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.symbol.d.ts
+	  Library referenced via 'es2019.symbol' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.intl.d.ts
+	  Library referenced via 'es2019.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2019.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.bigint.d.ts
+	  Library referenced via 'es2020.bigint' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	  Library referenced via 'es2020.bigint' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.sharedmemory.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.date.d.ts
+	  Library referenced via 'es2020.date' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.promise.d.ts
+	  Library referenced via 'es2020.promise' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.sharedmemory.d.ts
+	  Library referenced via 'es2020.sharedmemory' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.string.d.ts
+	  Library referenced via 'es2020.string' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.symbol.wellknown.d.ts
+	  Library referenced via 'es2020.symbol.wellknown' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.string.d.ts'
+	  Library referenced via 'es2020.symbol.wellknown' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.intl.d.ts
+	  Library referenced via 'es2020.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.bigint.d.ts'
+	  Library referenced via 'es2020.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.date.d.ts'
+	  Library referenced via 'es2020.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.number.d.ts'
+	  Library referenced via 'es2020.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.string.d.ts'
+	  Library referenced via 'es2020.intl' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.number.d.ts
+	  Library referenced via 'es2020.number' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es2020.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.decorators.d.ts
+	  Library referenced via 'decorators' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es5.d.ts'
+	../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.decorators.legacy.d.ts
+	  Library referenced via 'decorators.legacy' from file '../../../.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/node_modules/typescript/lib/lib.es5.d.ts'
+	node_modules/@vue/shared/dist/shared.d.ts
+	  Imported via '@vue/shared' from file 'node_modules/@vue/reactivity/dist/reactivity.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	node_modules/@vue/reactivity/dist/reactivity.d.ts
+	  Imported via '@vue/reactivity' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/reactivity/dist/reactivity.d.ts@3.5.18'
+	  Imported via '@vue/reactivity' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/reactivity/dist/reactivity.d.ts@3.5.18'
+	node_modules/@vue/runtime-core/dist/runtime-core.d.ts
+	  Imported via '@vue/runtime-core' from file 'node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts' with packageId '@vue/runtime-core/dist/runtime-core.d.ts@3.5.18'
+	  Imported via '@vue/runtime-core' from file 'node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts' with packageId '@vue/runtime-core/dist/runtime-core.d.ts@3.5.18'
+	node_modules/csstype/index.d.ts
+	  Imported via 'csstype' from file 'node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts' with packageId 'csstype/index.d.ts@3.1.3'
+	node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/jsx-runtime/index.d.ts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/jsx-runtime/index.d.ts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/dist/vue.d.mts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/dist/vue.d.mts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	node_modules/vue/jsx-runtime/index.d.ts
+	  Imported via "vue/jsx-runtime" from file 'src/main.ts' with packageId 'vue/jsx-runtime/index.d.ts@3.5.18+typescript@5.8.3' to import 'jsx' and 'jsxs' factory functions
+	  Imported via 'vue/jsx-runtime' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/jsx-runtime/index.d.ts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue/jsx-runtime' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/jsx-runtime/index.d.ts@3.5.18+typescript@5.8.3'
+	  Imported via "vue/jsx-runtime" from file 'src/App.vue' with packageId 'vue/jsx-runtime/index.d.ts@3.5.18+typescript@5.8.3' to import 'jsx' and 'jsxs' factory functions
+	  Imported via "vue/jsx-runtime" from file 'src/components/HelloWorld.vue' with packageId 'vue/jsx-runtime/index.d.ts@3.5.18+typescript@5.8.3' to import 'jsx' and 'jsxs' factory functions
+	  Imported via "vue/jsx-runtime" from file 'src/components/TodoList.vue' with packageId 'vue/jsx-runtime/index.d.ts@3.5.18+typescript@5.8.3' to import 'jsx' and 'jsxs' factory functions
+	node_modules/@babel/types/lib/index.d.ts
+	  Imported via '@babel/types' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@babel/types/lib/index.d.ts@7.28.2'
+	  Imported via '@babel/types' from file 'node_modules/@babel/parser/typings/babel-parser.d.ts' with packageId '@babel/types/lib/index.d.ts@7.28.2'
+	  File is CommonJS module because 'node_modules/@babel/types/package.json' has field "type" whose value is not "module"
+	node_modules/@babel/parser/typings/babel-parser.d.ts
+	  Imported via '@babel/parser' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@babel/parser/typings/babel-parser.d.ts@7.28.0'
+	  File is CommonJS module because 'node_modules/@babel/parser/package.json' has field "type" whose value is not "module"
+	node_modules/@vue/compiler-core/dist/compiler-core.d.ts
+	  Imported via '@vue/compiler-core' from file 'node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts' with packageId '@vue/compiler-core/dist/compiler-core.d.ts@3.5.18'
+	  Imported via '@vue/compiler-core' from file 'node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts' with packageId '@vue/compiler-core/dist/compiler-core.d.ts@3.5.18'
+	node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts
+	  Imported via '@vue/compiler-dom' from file 'node_modules/vue/dist/vue.d.mts' with packageId '@vue/compiler-dom/dist/compiler-dom.d.ts@3.5.18'
+	node_modules/vue/dist/vue.d.mts
+	  Imported via 'vue' from file 'src/main.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'node_modules/.vue-global-types/vue_3.5_0.d.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/HelloWorld.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/HelloWorld.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/HelloWorld.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/HelloWorld.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/HelloWorld.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/HelloWorld.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/TodoList.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/TodoList.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/TodoList.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/TodoList.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/TodoList.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/components/TodoList.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/App.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/App.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/App.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/App.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	  Imported via 'vue' from file 'src/App.vue' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	node_modules/.vue-global-types/vue_3.5_0.d.ts
+	  Type library referenced via '../node_modules/.vue-global-types/vue_3.5_0.d.ts' from file 'src/App.vue'
+	  Type library referenced via '../../node_modules/.vue-global-types/vue_3.5_0.d.ts' from file 'src/components/HelloWorld.vue'
+	  Type library referenced via '../../node_modules/.vue-global-types/vue_3.5_0.d.ts' from file 'src/components/TodoList.vue'
+	  File is ECMAScript module because 'package.json' has field "type" with value "module"
+	src/components/HelloWorld.vue
+	  Imported via './components/HelloWorld.vue' from file 'src/App.vue'
+	  Matched by include pattern 'src/**/*.vue' in 'tsconfig.app.json'
+	src/components/TodoList.vue
+	  Imported via './components/TodoList.vue' from file 'src/App.vue'
+	  Matched by include pattern 'src/**/*.vue' in 'tsconfig.app.json'
+	src/App.vue
+	  Imported via './App.vue' from file 'src/main.ts'
+	  Matched by include pattern 'src/**/*.vue' in 'tsconfig.app.json'
+	src/main.ts
+	  Matched by include pattern 'src/**/*.ts' in 'tsconfig.app.json'
+	node_modules/vite/types/hmrPayload.d.ts
+	  Imported via './hmrPayload' from file 'node_modules/vite/types/customEvent.d.ts' with packageId 'vite/types/hmrPayload.d.ts@7.1.1'
+	node_modules/vite/types/customEvent.d.ts
+	  Imported via './customEvent' from file 'node_modules/vite/types/hot.d.ts' with packageId 'vite/types/customEvent.d.ts@7.1.1'
+	node_modules/vite/types/hot.d.ts
+	  Imported via './hot' from file 'node_modules/vite/types/importMeta.d.ts' with packageId 'vite/types/hot.d.ts@7.1.1'
+	node_modules/vite/types/importGlob.d.ts
+	  Imported via './importGlob' from file 'node_modules/vite/types/importMeta.d.ts' with packageId 'vite/types/importGlob.d.ts@7.1.1'
+	node_modules/vite/types/importMeta.d.ts
+	  Referenced via './types/importMeta.d.ts' from file 'node_modules/vite/client.d.ts'
+	node_modules/vite/client.d.ts
+	  Type library referenced via 'vite/client' from file 'src/vite-env.d.ts' with packageId 'vite/client.d.ts@7.1.1'
+	src/vite-env.d.ts
+	  Matched by include pattern 'src/**/*.ts' in 'tsconfig.app.json'
+
+Info 122  [15:18:37.410] -----------------------------------------------
+Info 123  [15:18:37.412] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/package.json 250 undefined WatchType: package.json file
+Info 124  [15:18:37.414] AutoImportProviderProject: found 6 root files in 1 dependencies 0 referenced projects in 2.4106259999999793 ms
+Info 125  [15:18:37.415] Creating AutoImportProviderProject: /dev/null/autoImportProviderProject1*, currentDirectory: /home/skyler/source/side-projects/slow-copilot
+Info 126  [15:18:37.415] Starting updateGraphWorker: Project: /dev/null/autoImportProviderProject1*
+Info 127  [15:18:37.423] DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /dev/null/autoImportProviderProject1* WatchType: Failed Lookup Locations
+Info 128  [15:18:37.423] Elapsed:: 0.005633999999986372ms DirectoryWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /dev/null/autoImportProviderProject1* WatchType: Failed Lookup Locations
+Info 129  [15:18:37.423] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/postcss/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 130  [15:18:37.423] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":41,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/package.json"}}
+Info 131  [15:18:37.519] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vue/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 132  [15:18:37.519] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 133  [15:18:37.519] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 134  [15:18:37.520] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 135  [15:18:37.520] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-sfc/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 136  [15:18:37.520] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":42,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-sfc/package.json"}}
+Info 137  [15:18:37.521] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 138  [15:18:37.521] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 139  [15:18:37.521] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 140  [15:18:37.521] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/server-renderer/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 141  [15:18:37.521] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":43,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/server-renderer/package.json"}}
+Info 142  [15:18:37.521] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 143  [15:18:37.522] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 144  [15:18:37.522] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/csstype/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 145  [15:18:37.523] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vue/server-renderer/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 146  [15:18:37.523] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":44,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vue/server-renderer/package.json"}}
+Info 147  [15:18:37.523] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/typescript/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 148  [15:18:37.524] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vue/compiler-sfc/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 149  [15:18:37.524] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":45,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vue/compiler-sfc/package.json"}}
+Info 150  [15:18:37.524] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/magic-string/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 151  [15:18:37.524] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":46,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/magic-string/package.json"}}
+Info 152  [15:18:37.524] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/source-map-js/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 153  [15:18:37.524] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":47,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/source-map-js/package.json"}}
+Info 154  [15:18:37.524] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 155  [15:18:37.524] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/lib/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 156  [15:18:37.524] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/typings/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 157  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 158  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 159  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 160  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 161  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 162  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/vue/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 163  [15:18:37.525] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":48,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/vue/dist/package.json"}}
+Info 164  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/server-renderer/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 165  [15:18:37.525] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":49,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/server-renderer/dist/package.json"}}
+Info 166  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 167  [15:18:37.525] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":50,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/package.json"}}
+Info 168  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/typescript/lib/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 169  [15:18:37.525] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":51,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/typescript/lib/package.json"}}
+Info 170  [15:18:37.525] FileWatcher:: Added:: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-sfc/dist/package.json 2000 undefined Project: /dev/null/autoImportProviderProject1* WatchType: File location affecting resolution
+Info 171  [15:18:37.525] event:
+    {"seq":0,"type":"event","event":"createFileWatcher","body":{"id":52,"path":"/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-sfc/dist/package.json"}}
+Info 172  [15:18:37.525] Finishing updateGraphWorker: Project: /dev/null/autoImportProviderProject1* projectStateVersion: 1 projectProgramVersion: 0 structureChanged: true structureIsReused:: Not Elapsed: 115.28834500000005ms
+Info 173  [15:18:37.525] Project '/dev/null/autoImportProviderProject1*' (AutoImportProvider)
+Info 174  [15:18:37.526] 	Files (40)
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/shared/dist/shared.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/types/lib/index.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@babel/parser/typings/babel-parser.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-core/dist/compiler-core.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/reactivity/dist/reactivity.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-core/dist/runtime-core.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/csstype/index.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/dist/vue.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/dist/vue.d.mts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/server-renderer/dist/server-renderer.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/server-renderer/index.d.mts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/source-map-js/source-map.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/previous-map.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/input.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/css-syntax-error.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/declaration.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/root.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/warning.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/lazy-result.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/no-work-result.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/processor.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/result.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/document.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/rule.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/node.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/comment.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/container.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/at-rule.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/list.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/postcss.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/postcss/lib/postcss.d.mts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/magic-string/dist/magic-string.es.d.mts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/typescript/lib/typescript.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/compiler-sfc/index.d.mts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/jsx.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/server-renderer/index.d.ts
+	/home/skyler/source/side-projects/slow-copilot/node_modules/vue/compiler-sfc/index.d.ts
+
+
+	node_modules/@vue/shared/dist/shared.d.ts
+	  Imported via '@vue/shared' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/reactivity/dist/reactivity.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	  Imported via '@vue/shared' from file 'node_modules/@vue/server-renderer/dist/server-renderer.d.ts' with packageId '@vue/shared/dist/shared.d.ts@3.5.18'
+	node_modules/@babel/types/lib/index.d.ts
+	  Imported via '@babel/types' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@babel/types/lib/index.d.ts@7.28.2'
+	  Imported via '@babel/types' from file 'node_modules/@babel/parser/typings/babel-parser.d.ts' with packageId '@babel/types/lib/index.d.ts@7.28.2'
+	  Imported via '@babel/types' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId '@babel/types/lib/index.d.ts@7.28.2'
+	  Imported via '@babel/types' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId '@babel/types/lib/index.d.ts@7.28.2'
+	  File is CommonJS module because 'node_modules/@babel/types/package.json' has field "type" whose value is not "module"
+	node_modules/@babel/parser/typings/babel-parser.d.ts
+	  Imported via '@babel/parser' from file 'node_modules/@vue/compiler-core/dist/compiler-core.d.ts' with packageId '@babel/parser/typings/babel-parser.d.ts@7.28.0'
+	  Imported via '@babel/parser' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId '@babel/parser/typings/babel-parser.d.ts@7.28.0'
+	  Imported via '@babel/parser' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId '@babel/parser/typings/babel-parser.d.ts@7.28.0'
+	  File is CommonJS module because 'node_modules/@babel/parser/package.json' has field "type" whose value is not "module"
+	node_modules/@vue/compiler-core/dist/compiler-core.d.ts
+	  Imported via '@vue/compiler-core' from file 'node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts' with packageId '@vue/compiler-core/dist/compiler-core.d.ts@3.5.18'
+	  Imported via '@vue/compiler-core' from file 'node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts' with packageId '@vue/compiler-core/dist/compiler-core.d.ts@3.5.18'
+	  Imported via '@vue/compiler-core' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId '@vue/compiler-core/dist/compiler-core.d.ts@3.5.18'
+	  Imported via '@vue/compiler-core' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId '@vue/compiler-core/dist/compiler-core.d.ts@3.5.18'
+	node_modules/@vue/compiler-dom/dist/compiler-dom.d.ts
+	  Imported via '@vue/compiler-dom' from file 'node_modules/vue/dist/vue.d.ts' with packageId '@vue/compiler-dom/dist/compiler-dom.d.ts@3.5.18'
+	  Imported via '@vue/compiler-dom' from file 'node_modules/vue/dist/vue.d.mts' with packageId '@vue/compiler-dom/dist/compiler-dom.d.ts@3.5.18'
+	node_modules/@vue/reactivity/dist/reactivity.d.ts
+	  Imported via '@vue/reactivity' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/reactivity/dist/reactivity.d.ts@3.5.18'
+	  Imported via '@vue/reactivity' from file 'node_modules/@vue/runtime-core/dist/runtime-core.d.ts' with packageId '@vue/reactivity/dist/reactivity.d.ts@3.5.18'
+	node_modules/@vue/runtime-core/dist/runtime-core.d.ts
+	  Imported via '@vue/runtime-core' from file 'node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts' with packageId '@vue/runtime-core/dist/runtime-core.d.ts@3.5.18'
+	  Imported via '@vue/runtime-core' from file 'node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts' with packageId '@vue/runtime-core/dist/runtime-core.d.ts@3.5.18'
+	node_modules/csstype/index.d.ts
+	  Imported via 'csstype' from file 'node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts' with packageId 'csstype/index.d.ts@3.1.3'
+	node_modules/@vue/runtime-dom/dist/runtime-dom.d.ts
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/dist/vue.d.ts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/dist/vue.d.ts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/dist/vue.d.mts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/dist/vue.d.mts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	  Imported via '@vue/runtime-dom' from file 'node_modules/vue/jsx.d.ts' with packageId '@vue/runtime-dom/dist/runtime-dom.d.ts@3.5.18'
+	node_modules/vue/dist/vue.d.ts
+	  Root file specified for compilation
+	node_modules/vue/dist/vue.d.mts
+	  Imported via 'vue' from file 'node_modules/@vue/server-renderer/dist/server-renderer.d.ts' with packageId 'vue/dist/vue.d.mts@3.5.18+typescript@5.8.3'
+	node_modules/@vue/server-renderer/dist/server-renderer.d.ts
+	  Imported via '@vue/server-renderer' from file 'node_modules/vue/server-renderer/index.d.mts' with packageId '@vue/server-renderer/dist/server-renderer.d.ts@3.5.18+vue@3.5.18'
+	  Imported via '@vue/server-renderer' from file 'node_modules/vue/server-renderer/index.d.ts' with packageId '@vue/server-renderer/dist/server-renderer.d.ts@3.5.18+vue@3.5.18'
+	node_modules/vue/server-renderer/index.d.mts
+	  Root file specified for compilation
+	node_modules/source-map-js/source-map.d.ts
+	  Imported via 'source-map-js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'source-map-js/source-map.d.ts@1.2.1'
+	  Imported via 'source-map-js' from file 'node_modules/postcss/lib/previous-map.d.ts' with packageId 'source-map-js/source-map.d.ts@1.2.1'
+	node_modules/postcss/lib/previous-map.d.ts
+	  Imported via './previous-map.js' from file 'node_modules/postcss/lib/input.d.ts' with packageId 'postcss/lib/previous-map.d.ts@8.5.6'
+	node_modules/postcss/lib/input.d.ts
+	  Imported via './input.js' from file 'node_modules/postcss/lib/css-syntax-error.d.ts' with packageId 'postcss/lib/input.d.ts@8.5.6'
+	  Imported via './input.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/input.d.ts@8.5.6'
+	  Imported via './input.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/input.d.ts@8.5.6'
+	node_modules/postcss/lib/css-syntax-error.d.ts
+	  Imported via './css-syntax-error.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/css-syntax-error.d.ts@8.5.6'
+	  Imported via './css-syntax-error.js' from file 'node_modules/postcss/lib/warning.d.ts' with packageId 'postcss/lib/css-syntax-error.d.ts@8.5.6'
+	  Imported via './css-syntax-error.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/css-syntax-error.d.ts@8.5.6'
+	node_modules/postcss/lib/declaration.d.ts
+	  Imported via './declaration.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/declaration.d.ts@8.5.6'
+	  Imported via './declaration.js' from file 'node_modules/postcss/lib/container.d.ts' with packageId 'postcss/lib/declaration.d.ts@8.5.6'
+	  Imported via './declaration.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/declaration.d.ts@8.5.6'
+	node_modules/postcss/lib/root.d.ts
+	  Imported via './root.js' from file 'node_modules/postcss/lib/lazy-result.d.ts' with packageId 'postcss/lib/root.d.ts@8.5.6'
+	  Imported via './root.js' from file 'node_modules/postcss/lib/no-work-result.d.ts' with packageId 'postcss/lib/root.d.ts@8.5.6'
+	  Imported via './root.js' from file 'node_modules/postcss/lib/processor.d.ts' with packageId 'postcss/lib/root.d.ts@8.5.6'
+	  Imported via './root.js' from file 'node_modules/postcss/lib/document.d.ts' with packageId 'postcss/lib/root.d.ts@8.5.6'
+	  Imported via './root.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/root.d.ts@8.5.6'
+	  Imported via './root.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/root.d.ts@8.5.6'
+	node_modules/postcss/lib/warning.d.ts
+	  Imported via './warning.js' from file 'node_modules/postcss/lib/lazy-result.d.ts' with packageId 'postcss/lib/warning.d.ts@8.5.6'
+	  Imported via './warning.js' from file 'node_modules/postcss/lib/no-work-result.d.ts' with packageId 'postcss/lib/warning.d.ts@8.5.6'
+	  Imported via './warning.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/warning.d.ts@8.5.6'
+	  Imported via './warning.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/warning.d.ts@8.5.6'
+	node_modules/postcss/lib/lazy-result.d.ts
+	  Imported via './lazy-result.js' from file 'node_modules/postcss/lib/processor.d.ts' with packageId 'postcss/lib/lazy-result.d.ts@8.5.6'
+	  Imported via './lazy-result.js' from file 'node_modules/postcss/lib/no-work-result.d.ts' with packageId 'postcss/lib/lazy-result.d.ts@8.5.6'
+	  Imported via './lazy-result.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/lazy-result.d.ts@8.5.6'
+	node_modules/postcss/lib/no-work-result.d.ts
+	  Imported via './no-work-result.js' from file 'node_modules/postcss/lib/processor.d.ts' with packageId 'postcss/lib/no-work-result.d.ts@8.5.6'
+	node_modules/postcss/lib/processor.d.ts
+	  Imported via './processor.js' from file 'node_modules/postcss/lib/result.d.ts' with packageId 'postcss/lib/processor.d.ts@8.5.6'
+	  Imported via './processor.js' from file 'node_modules/postcss/lib/lazy-result.d.ts' with packageId 'postcss/lib/processor.d.ts@8.5.6'
+	  Imported via './processor.js' from file 'node_modules/postcss/lib/no-work-result.d.ts' with packageId 'postcss/lib/processor.d.ts@8.5.6'
+	  Imported via './processor.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/processor.d.ts@8.5.6'
+	node_modules/postcss/lib/result.d.ts
+	  Imported via './result.js' from file 'node_modules/postcss/lib/document.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	  Imported via './result.js' from file 'node_modules/postcss/lib/lazy-result.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	  Imported via './result.js' from file 'node_modules/postcss/lib/root.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	  Imported via './result.js' from file 'node_modules/postcss/lib/no-work-result.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	  Imported via './result.js' from file 'node_modules/postcss/lib/processor.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	  Imported via './result.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	  Imported via './result.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/result.d.ts@8.5.6'
+	node_modules/postcss/lib/document.d.ts
+	  Imported via './document.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/document.d.ts@8.5.6'
+	  Imported via './document.js' from file 'node_modules/postcss/lib/processor.d.ts' with packageId 'postcss/lib/document.d.ts@8.5.6'
+	  Imported via './document.js' from file 'node_modules/postcss/lib/lazy-result.d.ts' with packageId 'postcss/lib/document.d.ts@8.5.6'
+	  Imported via './document.js' from file 'node_modules/postcss/lib/root.d.ts' with packageId 'postcss/lib/document.d.ts@8.5.6'
+	  Imported via './document.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/document.d.ts@8.5.6'
+	node_modules/postcss/lib/rule.d.ts
+	  Imported via './rule.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/rule.d.ts@8.5.6'
+	  Imported via './rule.js' from file 'node_modules/postcss/lib/container.d.ts' with packageId 'postcss/lib/rule.d.ts@8.5.6'
+	  Imported via './rule.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/rule.d.ts@8.5.6'
+	node_modules/postcss/lib/node.d.ts
+	  Imported via './node.js' from file 'node_modules/postcss/lib/comment.d.ts' with packageId 'postcss/lib/node.d.ts@8.5.6'
+	  Imported via './node.js' from file 'node_modules/postcss/lib/declaration.d.ts' with packageId 'postcss/lib/node.d.ts@8.5.6'
+	  Imported via './node.js' from file 'node_modules/postcss/lib/warning.d.ts' with packageId 'postcss/lib/node.d.ts@8.5.6'
+	  Imported via './node.js' from file 'node_modules/postcss/lib/container.d.ts' with packageId 'postcss/lib/node.d.ts@8.5.6'
+	  Imported via './node.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/node.d.ts@8.5.6'
+	node_modules/postcss/lib/comment.d.ts
+	  Imported via './comment.js' from file 'node_modules/postcss/lib/container.d.ts' with packageId 'postcss/lib/comment.d.ts@8.5.6'
+	  Imported via './comment.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/comment.d.ts@8.5.6'
+	  Imported via './comment.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/comment.d.ts@8.5.6'
+	node_modules/postcss/lib/container.d.ts
+	  Imported via './container.js' from file 'node_modules/postcss/lib/at-rule.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/comment.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/declaration.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/document.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/root.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/rule.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	  Imported via './container.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/container.d.ts@8.5.6'
+	node_modules/postcss/lib/at-rule.d.ts
+	  Imported via './at-rule.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/at-rule.d.ts@8.5.6'
+	  Imported via './at-rule.js' from file 'node_modules/postcss/lib/container.d.ts' with packageId 'postcss/lib/at-rule.d.ts@8.5.6'
+	  Imported via './at-rule.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/at-rule.d.ts@8.5.6'
+	  Imported via './at-rule.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/at-rule.d.ts@8.5.6'
+	node_modules/postcss/lib/list.d.ts
+	  Imported via './list.js' from file 'node_modules/postcss/lib/postcss.d.ts' with packageId 'postcss/lib/list.d.ts@8.5.6'
+	node_modules/postcss/lib/postcss.d.ts
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/postcss.d.mts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/input.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/previous-map.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/document.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/result.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/lazy-result.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/root.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/no-work-result.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/processor.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/node.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	  Imported via './postcss.js' from file 'node_modules/postcss/lib/container.d.ts' with packageId 'postcss/lib/postcss.d.ts@8.5.6'
+	node_modules/postcss/lib/postcss.d.mts
+	  Imported via 'postcss' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId 'postcss/lib/postcss.d.mts@8.5.6'
+	node_modules/magic-string/dist/magic-string.es.d.mts
+	  Imported via 'magic-string' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId 'magic-string/dist/magic-string.es.d.mts@0.30.17'
+	  Imported via 'magic-string' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId 'magic-string/dist/magic-string.es.d.mts@0.30.17'
+	node_modules/typescript/lib/typescript.d.ts
+	  Imported via 'typescript' from file 'node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts' with packageId 'typescript/lib/typescript.d.ts@5.8.3'
+	node_modules/@vue/compiler-sfc/dist/compiler-sfc.d.ts
+	  Imported via '@vue/compiler-sfc' from file 'node_modules/vue/compiler-sfc/index.d.mts' with packageId '@vue/compiler-sfc/dist/compiler-sfc.d.ts@3.5.18'
+	  Imported via '@vue/compiler-sfc' from file 'node_modules/vue/compiler-sfc/index.d.ts' with packageId '@vue/compiler-sfc/dist/compiler-sfc.d.ts@3.5.18'
+	node_modules/vue/compiler-sfc/index.d.mts
+	  Root file specified for compilation
+	node_modules/vue/jsx.d.ts
+	  Root file specified for compilation
+	node_modules/vue/server-renderer/index.d.ts
+	  Root file specified for compilation
+	node_modules/vue/compiler-sfc/index.d.ts
+	  Root file specified for compilation
+
+Info 175  [15:18:37.526] -----------------------------------------------
+Info 176  [15:18:37.527] event:
+    {"seq":0,"type":"event","event":"projectLoadingFinish","body":{"projectName":"/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json"}}
+Info 177  [15:18:37.528] event:
+    {"seq":0,"type":"event","event":"telemetry","body":{"telemetryEventName":"projectInfo","payload":{"projectId":"c169bc5b38de2407dbab7bad3204c92368ab654dc6e6bc9744c13ac75c9b6f90","fileStats":{"js":0,"jsSize":0,"jsx":0,"jsxSize":0,"ts":1,"tsSize":111,"tsx":0,"tsxSize":0,"dts":66,"dtsSize":4128808,"deferred":0,"deferredSize":0},"compilerOptions":{"noEmit":true,"module":"esnext","moduleResolution":"bundler","resolveJsonModule":true,"allowImportingTsExtensions":true,"moduleDetection":"force","jsx":"preserve","jsxImportSource":"","noImplicitThis":true,"strict":true,"verbatimModuleSyntax":true,"target":"esnext","useDefineForClassFields":true,"esModuleInterop":true,"forceConsistentCasingInFileNames":true,"skipLibCheck":true,"lib":["es2020","dom","dom.iterable"],"types":[],"tsBuildInfoFile":"","noUnusedLocals":true,"noUnusedParameters":true,"erasableSyntaxOnly":true,"noFallthroughCasesInSwitch":true,"noUncheckedSideEffectImports":true},"typeAcquisition":{"enable":false,"include":false,"exclude":false},"extends":true,"files":false,"include":true,"exclude":false,"compileOnSave":false,"configFileName":"other","projectType":"configured","languageServiceEnabled":true,"version":"5.9.2"}}}
+Info 178  [15:18:37.529] event:
+    {"seq":0,"type":"event","event":"configFileDiag","body":{"triggerFile":"/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue","configFile":"/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json","diagnostics":[]}}
+Info 179  [15:18:37.529] Project '/home/skyler/source/side-projects/slow-copilot/tsconfig.json' (Configured)
+Info 179  [15:18:37.529] 	Files (0) InitialLoadPending
+
+Info 179  [15:18:37.529] -----------------------------------------------
+Info 179  [15:18:37.529] Project '/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json' (Configured)
+Info 179  [15:18:37.529] 	Files (70)
+
+Info 179  [15:18:37.529] -----------------------------------------------
+Info 179  [15:18:37.529] Project '/dev/null/autoImportProviderProject1*' (AutoImportProvider)
+Info 179  [15:18:37.529] 	Files (40)
+
+Info 179  [15:18:37.529] -----------------------------------------------
+Info 179  [15:18:37.529] Open files:
+Info 179  [15:18:37.529] 	FileName: /home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue ProjectRootPath: /home/skyler/source/side-projects/slow-copilot
+Info 179  [15:18:37.529] 		Projects: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json
+Perf 179  [15:18:37.530] 2::updateOpen: elapsed time (in milliseconds) 796.1515
+Info 180  [15:18:37.530] response:
+    {"seq":0,"type":"response","command":"updateOpen","request_seq":2,"success":true,"performanceData":{"updateGraphDurationMs":694.987336,"createAutoImportProviderProgramDurationMs":120.147426},"body":true}
+Info 181  [15:18:37.530] event:
+    {"seq":0,"type":"event","event":"typingsInstallerPid","body":{"pid":33357}}
+Info 182  [15:18:37.530] request:
+    {
+      "seq": 3,
+      "type": "request",
+      "command": "projectInfo",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "needFileNameList": false
+      }
+    }
+Perf 183  [15:18:37.531] 3::projectInfo: elapsed time (in milliseconds) 0.3686
+Info 184  [15:18:37.531] response:
+    {"seq":0,"type":"response","command":"projectInfo","request_seq":3,"success":true,"body":{"configFileName":"/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json","languageServiceDisabled":false}}
+Info 185  [15:18:37.531] request:
+    {
+      "seq": 4,
+      "type": "request",
+      "command": "configure",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "formatOptions": {
+          "tabSize": 2,
+          "indentSize": 2,
+          "convertTabsToSpaces": true,
+          "newLineCharacter": "\n",
+          "insertSpaceAfterCommaDelimiter": true,
+          "insertSpaceAfterConstructor": false,
+          "insertSpaceAfterSemicolonInForStatements": true,
+          "insertSpaceBeforeAndAfterBinaryOperators": true,
+          "insertSpaceAfterKeywordsInControlFlowStatements": true,
+          "insertSpaceAfterFunctionKeywordForAnonymousFunctions": true,
+          "insertSpaceBeforeFunctionParenthesis": false,
+          "insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis": false,
+          "insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets": false,
+          "insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": true,
+          "insertSpaceAfterOpeningAndBeforeClosingEmptyBraces": true,
+          "insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces": false,
+          "insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces": false,
+          "placeOpenBraceOnNewLineForFunctions": false,
+          "placeOpenBraceOnNewLineForControlBlocks": false,
+          "semicolons": "ignore",
+          "indentSwitchCase": true
+        },
+        "preferences": {
+          "quotePreference": "auto",
+          "importModuleSpecifierEnding": "auto",
+          "jsxAttributeCompletionStyle": "auto",
+          "allowTextChangesInNewFiles": true,
+          "providePrefixAndSuffixTextForRename": true,
+          "allowRenameOfImportPath": true,
+          "includeAutomaticOptionalChainCompletions": true,
+          "provideRefactorNotApplicableReason": true,
+          "generateReturnInDocTemplate": true,
+          "includeCompletionsForImportStatements": true,
+          "includeCompletionsWithSnippetText": true,
+          "includeCompletionsWithClassMemberSnippets": true,
+          "includeCompletionsWithObjectLiteralMethodSnippets": true,
+          "autoImportFileExcludePatterns": [],
+          "autoImportSpecifierExcludeRegexes": [],
+          "preferTypeOnlyAutoImports": false,
+          "useLabelDetailsInCompletionEntries": true,
+          "allowIncompleteCompletions": true,
+          "displayPartsForJSDoc": true,
+          "disableLineTextInReferences": true,
+          "interactiveInlayHints": true,
+          "includeCompletionsForModuleExports": true,
+          "includeInlayParameterNameHints": "none",
+          "includeInlayParameterNameHintsWhenArgumentMatchesName": false,
+          "includeInlayFunctionParameterTypeHints": false,
+          "includeInlayVariableTypeHints": false,
+          "includeInlayVariableTypeHintsWhenTypeMatchesName": false,
+          "includeInlayPropertyDeclarationTypeHints": false,
+          "includeInlayFunctionLikeReturnTypeHints": false,
+          "includeInlayEnumMemberValueHints": false,
+          "organizeImportsIgnoreCase": "auto",
+          "maximumHoverLength": 500
+        }
+      }
+    }
+Info 186  [15:18:37.531] Host configuration update for file /home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue
+Info 187  [15:18:37.532] response:
+    {"seq":0,"type":"response","command":"configure","request_seq":4,"success":true}
+Perf 188  [15:18:37.532] 4::configure: async elapsed time (in milliseconds) 0.3829
+Info 189  [15:18:37.532] request:
+    {
+      "seq": 5,
+      "type": "request",
+      "command": "getApplicableRefactors",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "startLine": 22,
+        "startOffset": 74,
+        "endLine": 22,
+        "endOffset": 74,
+        "triggerReason": "implicit",
+        "includeInteractiveActions": true
+      }
+    }
+Perf 190  [15:18:37.551] 5::getApplicableRefactors: elapsed time (in milliseconds) 18.8716
+Info 191  [15:18:37.551] response:
+    {"seq":0,"type":"response","command":"getApplicableRefactors","request_seq":5,"success":true,"body":[{"name":"Convert export","description":"Convert default export to named export","actions":[{"name":"Convert default export to named export","description":"Convert default export to named export","kind":"refactor.rewrite.export.named","notApplicableReason":"Could not find export statement"},{"name":"Convert named export to default export","description":"Convert named export to default export","kind":"refactor.rewrite.export.default","notApplicableReason":"Could not find export statement"}]},{"name":"Convert import","description":"Convert namespace import to named imports","actions":[{"name":"Convert namespace import to named imports","description":"Convert namespace import to named imports","kind":"refactor.rewrite.import.named","notApplicableReason":"Selection is not an import declaration."}]},{"name":"Convert import","description":"Convert named imports to default import","actions":[{"name":"Convert named imports to default import","description":"Convert named imports to default import","kind":"refactor.rewrite.import.default","notApplicableReason":"Selection is not an import declaration."}]},{"name":"Convert import","description":"Convert named imports to namespace import","actions":[{"name":"Convert named imports to namespace import","description":"Convert named imports to namespace import","kind":"refactor.rewrite.import.namespace","notApplicableReason":"Selection is not an import declaration."}]},{"name":"Extract type","description":"Extract type","actions":[{"name":"Extract to typedef","description":"Extract to typedef","kind":"refactor.extract.typedef","notApplicableReason":"Selection is not a valid type node"},{"name":"Extract to type alias","description":"Extract to type alias","kind":"refactor.extract.type","notApplicableReason":"Selection is not a valid type node"},{"name":"Extract to interface","description":"Extract to interface","kind":"refactor.extract.interface","notApplicableReason":"Selection is not a valid type node"}]},{"name":"Move to file","description":"Move to file","actions":[{"name":"Move to file","description":"Move to file","kind":"refactor.move.file","range":{"start":{"line":89,"offset":1},"end":{"line":92,"offset":4}}}]},{"name":"Move to a new file","description":"Move to a new file","actions":[{"name":"Move to a new file","description":"Move to a new file","kind":"refactor.move.newFile","range":{"start":{"line":89,"offset":1},"end":{"line":92,"offset":4}}}]},{"name":"Add or remove braces in an arrow function","description":"Add or remove braces in an arrow function","actions":[{"name":"Add braces to arrow function","description":"Add braces to arrow function","kind":"refactor.rewrite.arrow.braces.add","notApplicableReason":"Could not find a containing arrow function"},{"name":"Remove braces from arrow function","description":"Remove braces from arrow function","kind":"refactor.rewrite.arrow.braces.remove","notApplicableReason":"Could not find a containing arrow function"}]},{"name":"Extract Symbol","description":"Extract function","actions":[{"name":"Extract Function","description":"Extract function","kind":"refactor.extract.function","notApplicableReason":"Cannot extract empty range."}]},{"name":"Extract Symbol","description":"Extract constant","actions":[{"name":"Extract Constant","description":"Extract constant","kind":"refactor.extract.constant","notApplicableReason":"Cannot extract empty range."}]},{"name":"Generate 'get' and 'set' accessors","description":"Generate 'get' and 'set' accessors","actions":[{"name":"Generate 'get' and 'set' accessors","description":"Generate 'get' and 'set' accessors","kind":"refactor.rewrite.property.generateAccessors","notApplicableReason":"Could not find property for which to generate accessor"}]},{"name":"Infer function return type","description":"Infer function return type","actions":[{"name":"Infer function return type","description":"Infer function return type","kind":"refactor.rewrite.function.returnType","notApplicableReason":"Return type must be inferred from a function"}]}]}
+Info 192  [15:18:37.552] request:
+    {
+      "seq": 7,
+      "type": "request",
+      "command": "geterr",
+      "arguments": {
+        "delay": 0,
+        "files": [
+          {
+            "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+            "ranges": [
+              {
+                "startLine": 1,
+                "startOffset": 1,
+                "endLine": 42,
+                "endOffset": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+Perf 193  [15:18:37.552] 7::geterr: async elapsed time (in milliseconds) 0.4318
+Info 194  [15:18:37.552] request:
+    {
+      "seq": 8,
+      "type": "request",
+      "command": "watchChange",
+      "arguments": [
+        {
+          "id": 10,
+          "updated": [
+            "/home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts"
+          ]
+        }
+      ]
+    }
+Info 195  [15:18:37.552] DirectoryWatcher:: Triggered with /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts :: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined WatchType: node_modules for closed script infos and package.jsons affecting module specifier cache
+Info 196  [15:18:37.552] Elapsed:: 0.07000599999992119ms DirectoryWatcher:: Triggered with /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts :: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined WatchType: node_modules for closed script infos and package.jsons affecting module specifier cache
+Info 197  [15:18:37.552] DirectoryWatcher:: Triggered with /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts :: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 198  [15:18:37.553] Elapsed:: 0.1777349999999842ms DirectoryWatcher:: Triggered with /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts :: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /home/skyler/source/side-projects/slow-copilot/tsconfig.app.json WatchType: Failed Lookup Locations
+Info 199  [15:18:37.553] DirectoryWatcher:: Triggered with /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts :: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /dev/null/autoImportProviderProject1* WatchType: Failed Lookup Locations
+Info 200  [15:18:37.553] Elapsed:: 0.005576000000019121ms DirectoryWatcher:: Triggered with /home/skyler/source/side-projects/slow-copilot/node_modules/.vue-global-types/vue_3.5_0.d.ts :: WatchInfo: /home/skyler/source/side-projects/slow-copilot/node_modules 1 undefined Project: /dev/null/autoImportProviderProject1* WatchType: Failed Lookup Locations
+Perf 201  [15:18:37.553] 8::watchChange: async elapsed time (in milliseconds) 0.5521
+Info 202  [15:18:37.553] request:
+    {
+      "seq": 9,
+      "type": "request",
+      "command": "getSupportedCodeFixes",
+      "arguments": null
+    }
+Perf 203  [15:18:37.553] 9::getSupportedCodeFixes: elapsed time (in milliseconds) 0.1979
+Info 204  [15:18:37.553] response:
+    {"seq":0,"type":"response","command":"getSupportedCodeFixes","request_seq":9,"success":true,"body":["2352","1375","2853","1431","2345","2322","2678","2356","2362","2363","2736","2365","2367","2801","2461","2495","2802","2549","2548","2488","2504","2339","2349","2351","2304","18004","2612","1329","1541","1542","7051","2412","2375","2379","80004","80002","80006","80001","2713","1205","1484","1485","80009","2690","2420","2720","2552","2663","2662","2503","2686","2693","1361","2581","2583","2584","2593","2311","2592","2582","2580","2591","2833","2689","2874","2719","2530","2603","2344","4113","4112","4116","4114","4115","4119","4121","4120","4122","4111","2683","2459","5086","5087","2551","2568","2570","2724","4117","4123","2769","2355","2741","2739","2740","1360","2348","2554","2307","7016","2875","2515","2654","2655","2653","2656","2650","17009","2377","17004","2845","1378","2854","1432","1312","1451","1382","1381","8024","1272","6133","6196","6138","6192","6198","6199","6205","7027","7028","8020","17019","17020","2774","9007","9008","9009","9010","9011","9012","9013","9019","9038","9014","9020","9021","9016","9015","9018","9037","9017","9023","9025","9039","9035","1308","2852","1103","2610","2611","7034","7005","7006","7019","7033","7010","7032","7008","7046","7043","7044","7047","7048","7050","7049","7045","1064","1002","1003","1005","1006","1007","1009","1010","1011","1012","1013","1014","1015","1016","1017","1018","1019","1020","1021","1022","1024","1025","1028","1029","1030","1031","1034","1035","1036","1038","1039","1040","1042","1044","1046","1047","1048","1049","1051","1052","1053","1054","1055","1056","1058","1059","1060","1061","1062","1063","1065","1066","1068","1069","1070","1071","1079","1084","1089","1090","1091","1092","1093","1094","1095","1096","1097","1098","1099","1100","1101","1102","1104","1105","1106","1107","1108","1109","1110","1111","1113","1114","1115","1116","1117","1118","1119","1120","1121","1123","1124","1125","1126","1127","1128","1129","1130","1131","1132","1134","1135","1136","1137","1138","1139","1140","1141","1142","1144","1145","1146","1147","1148","1149","1155","1156","1160","1161","1162","1163","1164","1165","1166","1168","1169","1170","1171","1172","1173","1174","1175","1176","1177","1178","1179","1180","1181","1182","1183","1184","1185","1186","1187","1188","1189","1190","1191","1192","1193","1194","1195","1196","1197","1198","1199","1200","1202","1203","1206","1207","1209","1210","1211","1212","1213","1214","1215","1216","1218","1221","1222","1223","1224","1225","1226","1227","1228","1229","1230","1231","1232","1233","1234","1235","1236","1237","1238","1239","1240","1241","1242","1243","1244","1245","1246","1247","1248","1249","1250","1251","1252","1253","1254","1255","1257","1258","1259","1260","1261","1262","1263","1264","1265","1266","1267","1268","1269","1270","1271","1273","1274","1275","1276","1277","1278","1279","1280","1281","1282","1283","1284","1285","1286","1287","1288","1289","1290","1291","1292","1293","1294","1295","1300","1309","1313","1314","1315","1316","1317","1318","1319","1320","1321","1322","1323","1324","1325","1326","1327","1328","1330","1331","1332","1333","1334","1335","1337","1338","1339","1340","1341","1343","1344","1345","1346","1347","1348","1349","1351","1352","1353","1354","1355","1356","1357","1358","1359","1362","1363","1368","1379","1380","1385","1386","1387","1388","1389","1390","1392","1433","1434","1435","1436","1437","1438","1439","1440","1441","1442","1443","1448","1453","1454","1455","1456","1463","1464","1470","1471","1472","1473","1474","1477","1478","1479","1486","1487","1488","1489","1490","1491","1492","1493","1494","1495","1496","1497","1498","1499","1500","1501","1502","1503","1504","1505","1506","1507","1508","1509","1510","1511","1512","1513","1514","1515","1516","1517","1518","1519","1520","1521","1522","1523","1524","1525","1526","1527","1528","1529","1530","1531","1532","1533","1534","1535","1536","1537","1538","1539","1543","1544","1545","1546","2200","2201","2202","2203","2204","2205","2206","2207","2208","2209","2210","2300","2301","2302","2303","2305","2306","2308","2309","2310","2312","2313","2314","2315","2316","2317","2318","2319","2320","2321","2323","2324","2325","2326","2327","2328","2329","2330","2331","2332","2334","2335","2336","2337","2338","2340","2341","2343","2346","2347","2350","2353","2354","2357","2358","2359","2364","2366","2368","2369","2370","2371","2372","2373","2374","2376","2378","2383","2384","2385","2386","2387","2388","2389","2390","2391","2392","2393","2394","2395","2396","2397","2398","2399","2400","2401","2402","2403","2404","2405","2406","2407","2408","2409","2410","2411","2413","2414","2415","2416","2417","2418","2419","2422","2423","2425","2426","2427","2428","2430","2431","2432","2433","2434","2435","2436","2437","2438","2439","2440","2441","2442","2443","2444","2445","2446","2447","2448","2449","2450","2451","2452","2454","2456","2457","2458","2460","2462","2463","2464","2465","2466","2467","2468","2469","2472","2473","2474","2475","2476","2477","2478","2480","2481","2483","2484","2487","2489","2490","2491","2492","2493","2494","2496","2497","2498","2499","2500","2501","2502","2505","2506","2507","2508","2509","2510","2511","2512","2513","2514","2516","2517","2518","2519","2520","2522","2523","2524","2526","2527","2528","2529","2531","2532","2533","2534","2536","2537","2538","2539","2540","2542","2543","2544","2545","2547","2550","2553","2555","2556","2558","2559","2560","2561","2562","2563","2564","2565","2566","2567","2571","2574","2575","2576","2577","2578","2585","2588","2589","2590","2594","2595","2596","2597","2598","2602","2604","2606","2607","2608","2609","2613","2614","2615","2616","2617","2618","2619","2620","2621","2623","2624","2625","2626","2627","2628","2629","2630","2631","2632","2633","2634","2635","2636","2637","2638","2639","2649","2651","2652","2657","2658","2659","2660","2661","2664","2665","2666","2667","2668","2669","2670","2671","2672","2673","2674","2675","2676","2677","2679","2680","2681","2684","2685","2687","2688","2692","2694","2695","2696","2697","2698","2699","2700","2701","2702","2703","2704","2705","2706","2707","2708","2709","2710","2711","2712","2714","2715","2716","2717","2718","2721","2722","2723","2725","2726","2727","2729","2730","2731","2732","2733","2734","2735","2737","2742","2743","2744","2745","2746","2747","2748","2749","2750","2751","2752","2753","2754","2755","2756","2757","2758","2759","2760","2761","2762","2763","2764","2765","2766","2767","2768","2770","2771","2772","2773","2775","2776","2777","2778","2779","2780","2781","2783","2784","2785","2786","2787","2788","2789","2790","2791","2792","2793","2794","2795","2796","2797","2798","2799","2800","2803","2804","2806","2807","2808","2809","2810","2811","2812","2813","2814","2815","2816","2817","2818","2819","2820","2821","2822","2823","2834","2835","2836","2837","2838","2839","2840","2842","2843","2844","2846","2848","2849","2850","2851","2855","2856","2857","2858","2859","2860","2861","2862","2863","2864","2865","2866","2867","2868","2869","2870","2871","2872","2873","2876","2877","2878","2879","2880","2881","4000","4002","4004","4006","4008","4010","4012","4014","4016","4019","4020","4021","4022","4023","4024","4025","4026","4027","4028","4029","4030","4031","4032","4033","4034","4035","4036","4037","4038","4039","4040","4041","4042","4043","4044","4045","4046","4047","4048","4049","4050","4051","4052","4053","4054","4055","4056","4057","4058","4059","4060","4061","4062","4063","4064","4065","4066","4067","4068","4069","4070","4071","4072","4073","4074","4075","4076","4077","4078","4081","4082","4083","4084","4085","4091","4092","4094","4095","4096","4097","4098","4099","4100","4101","4102","4103","4104","4105","4106","4107","4108","4109","4110","4118","4124","4125","4126","4127","4128","5001","5009","5010","5012","5023","5024","5025","5033","5042","5047","5051","5052","5053","5054","5055","5056","5057","5058","5059","5061","5062","5063","5064","5065","5066","5067","5068","5069","5070","5071","5072","5073","5074","5075","5076","5077","5078","5079","5080","5081","5082","5083","5085","5088","5089","5090","5091","5092","5093","5094","5095","5096","5097","5098","5101","5102","5103","5104","5105","5107","5108","5109","5110","6044","6045","6046","6048","6050","6051","6053","6054","6059","6064","6082","6114","6131","6137","6140","6142","6188","6189","6200","6202","6229","6230","6231","6232","6233","6234","6236","6238","6258","6263","6266","6304","6305","6306","6307","6310","6369","6370","6377","6379","6504","6807","6931","7009","7011","7012","7013","7014","7015","7017","7018","7020","7022","7023","7024","7025","7026","7029","7030","7031","7035","7036","7039","7040","7041","7042","7052","7053","7054","7055","7056","7057","7058","7059","7060","7061","8000","8001","8002","8003","8004","8005","8006","8008","8009","8010","8011","8012","8013","8016","8017","8021","8022","8023","8025","8026","8027","8028","8029","8030","8031","8032","8033","8034","8035","8036","8037","8038","8039","9005","9006","9022","9026","9027","9028","9029","9030","9031","9032","9033","9034","9036","17000","17001","17002","17005","17006","17007","17008","17010","17011","17012","17013","17014","17015","17016","17017","17018","17021","18000","18002","18003","18006","18007","18009","18010","18011","18012","18013","18014","18015","18016","18017","18018","18019","18024","18026","18027","18028","18029","18030","18031","18032","18033","18035","18036","18037","18038","18039","18041","18042","18043","18045","18046","18047","18048","18049","18050","18051","18053","18054","18055","18056","18057","18058","18059","18060","18061","80005","80003","80008","80007"]}
+Info 205  [15:18:37.554] event:
+    {"seq":0,"type":"event","event":"syntaxDiag","body":{"file":"/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue","diagnostics":[]}}
+Info 206  [15:18:37.554] request:
+    {
+      "seq": 10,
+      "type": "request",
+      "command": "encodedSemanticClassifications-full",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "start": 0,
+        "length": 856,
+        "format": "2020"
+      }
+    }
+Perf 207  [15:18:37.716] 10::encodedSemanticClassifications-full: elapsed time (in milliseconds) 162.5250
+Info 208  [15:18:37.717] response:
+    {"seq":0,"type":"response","command":"encodedSemanticClassifications-full","request_seq":10,"success":true,"body":{"spans":[66,3,2561,52,11,2824,90,5,2057,98,3,2816,136,3,2560,204,5,2560,225,5,2560],"endOfLineState":0}}
+Info 209  [15:18:37.717] request:
+    {
+      "seq": 6,
+      "type": "request",
+      "command": "_vue:projectInfo",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "needFileNameList": false
+      }
+    }
+Perf 210  [15:18:37.717] 6::_vue:projectInfo: elapsed time (in milliseconds) 0.1115
+Info 211  [15:18:37.717] response:
+    {"seq":0,"type":"response","command":"_vue:projectInfo","request_seq":6,"success":true,"body":{"configFileName":"/home/skyler/source/side-projects/slow-copilot/tsconfig.app.json","languageServiceDisabled":false}}
+Info 212  [15:18:37.733] event:
+    {"seq":0,"type":"event","event":"semanticDiag","body":{"file":"/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue","diagnostics":[]}}
+Info 213  [15:18:37.735] event:
+    {"seq":0,"type":"event","event":"suggestionDiag","body":{"file":"/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue","diagnostics":[]}}
+Info 214  [15:18:37.735] event:
+    {"seq":0,"type":"event","event":"requestCompleted","body":{"request_seq":7,"performanceData":{"diagnosticsDuration":[{"syntaxDiag":0.20543500000007953,"semanticDiag":15.941582000000153,"suggestionDiag":1.699551000000156,"file":"/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue"}]}}}
+Info 215  [15:18:37.797] request:
+    {
+      "seq": 11,
+      "type": "request",
+      "command": "_vue:getComponentNames",
+      "arguments": [
+        "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue"
+      ]
+    }
+Perf 216  [15:18:37.798] 11::_vue:getComponentNames: async elapsed time (in milliseconds) 0.7577
+Info 217  [15:18:37.798] response:
+    {"seq":0,"type":"response","command":"_vue:getComponentNames","request_seq":11,"success":true,"body":["msg","count","Teleport","Suspense","KeepAlive","BaseTransition","Transition","TransitionGroup","HelloWorld"]}
+Info 218  [15:18:37.799] request:
+    {
+      "seq": 12,
+      "type": "request",
+      "command": "_vue:getComponentNames",
+      "arguments": [
+        "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue"
+      ]
+    }
+Perf 219  [15:18:37.799] 12::_vue:getComponentNames: async elapsed time (in milliseconds) 0.2230
+Info 220  [15:18:37.799] response:
+    {"seq":0,"type":"response","command":"_vue:getComponentNames","request_seq":12,"success":true,"body":["msg","count","Teleport","Suspense","KeepAlive","BaseTransition","Transition","TransitionGroup","HelloWorld"]}
+Info 221  [15:18:37.805] request:
+    {
+      "seq": 13,
+      "type": "request",
+      "command": "_vue:getElementNames",
+      "arguments": [
+        "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue"
+      ]
+    }
+Perf 222  [15:18:37.806] 13::_vue:getElementNames: async elapsed time (in milliseconds) 0.4962
+Info 223  [15:18:37.806] response:
+    {"seq":0,"type":"response","command":"_vue:getElementNames","request_seq":13,"success":true,"body":["a","abbr","address","area","article","aside","audio","b","base","bdi","bdo","blockquote","body","br","button","canvas","caption","cite","code","col","colgroup","data","datalist","dd","del","details","dfn","dialog","div","dl","dt","em","embed","fieldset","figcaption","figure","footer","form","h1","h2","h3","h4","h5","h6","head","header","hgroup","hr","html","i","iframe","img","input","ins","kbd","keygen","label","legend","li","link","main","map","mark","menu","meta","meter","nav","noindex","noscript","object","ol","optgroup","option","output","p","param","picture","pre","progress","q","rp","rt","ruby","s","samp","script","section","select","small","source","span","strong","style","sub","summary","sup","table","template","tbody","td","textarea","tfoot","th","thead","time","title","tr","track","u","ul","var","video","wbr","webview","svg","animate","animateMotion","animateTransform","circle","clipPath","defs","desc","ellipse","feBlend","feColorMatrix","feComponentTransfer","feComposite","feConvolveMatrix","feDiffuseLighting","feDisplacementMap","feDistantLight","feDropShadow","feFlood","feFuncA","feFuncB","feFuncG","feFuncR","feGaussianBlur","feImage","feMerge","feMergeNode","feMorphology","feOffset","fePointLight","feSpecularLighting","feSpotLight","feTile","feTurbulence","filter","foreignObject","g","image","line","linearGradient","marker","mask","metadata","mpath","path","pattern","polygon","polyline","radialGradient","rect","stop","switch","symbol","text","textPath","tspan","use","view"]}
+Info 224  [15:18:37.806] request:
+    {
+      "seq": 14,
+      "type": "request",
+      "command": "_vue:getElementNames",
+      "arguments": [
+        "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue"
+      ]
+    }
+Perf 225  [15:18:37.806] 14::_vue:getElementNames: async elapsed time (in milliseconds) 0.1655
+Info 226  [15:18:37.806] response:
+    {"seq":0,"type":"response","command":"_vue:getElementNames","request_seq":14,"success":true,"body":["a","abbr","address","area","article","aside","audio","b","base","bdi","bdo","blockquote","body","br","button","canvas","caption","cite","code","col","colgroup","data","datalist","dd","del","details","dfn","dialog","div","dl","dt","em","embed","fieldset","figcaption","figure","footer","form","h1","h2","h3","h4","h5","h6","head","header","hgroup","hr","html","i","iframe","img","input","ins","kbd","keygen","label","legend","li","link","main","map","mark","menu","meta","meter","nav","noindex","noscript","object","ol","optgroup","option","output","p","param","picture","pre","progress","q","rp","rt","ruby","s","samp","script","section","select","small","source","span","strong","style","sub","summary","sup","table","template","tbody","td","textarea","tfoot","th","thead","time","title","tr","track","u","ul","var","video","wbr","webview","svg","animate","animateMotion","animateTransform","circle","clipPath","defs","desc","ellipse","feBlend","feColorMatrix","feComponentTransfer","feComposite","feConvolveMatrix","feDiffuseLighting","feDisplacementMap","feDistantLight","feDropShadow","feFlood","feFuncA","feFuncB","feFuncG","feFuncR","feGaussianBlur","feImage","feMerge","feMergeNode","feMorphology","feOffset","fePointLight","feSpecularLighting","feSpotLight","feTile","feTurbulence","filter","foreignObject","g","image","line","linearGradient","marker","mask","metadata","mpath","path","pattern","polygon","polyline","radialGradient","rect","stop","switch","symbol","text","textPath","tspan","use","view"]}
+Info 227  [15:18:37.824] request:
+    {
+      "seq": 15,
+      "type": "request",
+      "command": "_vue:encodedSemanticClassifications-full",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "start": 0,
+        "length": 856,
+        "format": "2020"
+      }
+    }
+Perf 228  [15:18:37.827] 15::_vue:encodedSemanticClassifications-full: elapsed time (in milliseconds) 2.2891
+Info 229  [15:18:37.827] response:
+    {"seq":0,"type":"response","command":"_vue:encodedSemanticClassifications-full","request_seq":15,"success":true,"body":{"spans":[66,3,2561,52,11,2824,90,5,2057,98,3,2816,136,3,2560,204,5,2560,225,5,2560],"endOfLineState":0}}
+Info 230  [15:18:37.827] request:
+    {
+      "seq": 16,
+      "type": "request",
+      "command": "_vue:encodedSemanticClassifications-full",
+      "arguments": {
+        "file": "/home/skyler/source/side-projects/slow-copilot/src/components/HelloWorld.vue",
+        "start": 0,
+        "length": 856,
+        "format": "2020"
+      }
+    }
+Perf 231  [15:18:37.828] 16::_vue:encodedSemanticClassifications-full: elapsed time (in milliseconds) 1.7215
+Info 232  [15:18:37.828] response:
+    {"seq":0,"type":"response","command":"_vue:encodedSemanticClassifications-full","request_seq":16,"success":true,"body":{"spans":[66,3,2561,52,11,2824,90,5,2057,98,3,2816,136,3,2560,204,5,2560,225,5,2560],"endOfLineState":0}}
